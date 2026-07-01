@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore THE RED RELIC by BRQX. Hand-carved terracotta brick sculptures vitrified to perfection. Turn raw clay into a limited-edition museum masterpiece.">
+  <title>BRQX — The Red Relic Fine Art Gallery</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;600;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Background Ambient Lights -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="header-container">
+      <a href="#" class="logo" id="nav-logo">BRQX</a>
+      <nav class="nav-links">
+        <a href="#philosophy" id="link-philosophy">Philosophy</a>
+        <a href="#collection" id="link-collection">Collection</a>
+        <a href="#configurator" id="link-configurator">Configurator</a>
+        <a href="#mini-game" id="link-game">Memory Game</a>
+        <a href="#configurator" class="btn btn-nav" id="btn-nav-acquire">Acquire</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="sound-toggle" id="sound-toggle-btn" aria-label="Toggle Sound">
+          <svg class="sound-icon-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <svg class="sound-icon-off hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5zM23 9l-6 6M17 9l6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-text animate-fade-in">
+          <div class="badge" id="hero-badge">The Terracotta Renaissance</div>
+          <h1 class="hero-title" style="line-height: 1.15; margin-bottom: 20px;">
+            The Legendary <br>
+            <span class="text-gold">Red Brick.</span>
+          </h1>
+          <p class="hero-desc">
+            Not just a brick. A masterpiece of craftsmanship. Hand-chiseled by master artisans and vitrified at 2,000°F to stand the test of time.
+          </p>
+          <div class="hero-actions">
+            <a href="#configurator" class="btn btn-primary" id="btn-hero-acquire">Buy Now</a>
+            <a href="#mini-game" class="btn btn-secondary" id="btn-hero-explore">Play Challenge</a>
+          </div>
+        </div>
+        <div class="hero-visual animate-fade-in-delayed" id="hero-visual-card">
+          <div class="hero-image-wrapper">
+            <img src="assets/sculpted_brick_hero.jpg" alt="BRQX Sculpted Brick Art Masterpiece" class="hero-img" id="hero-main-img">
+            <div class="glow-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Section (Bengali Brand Story) -->
+    <section class="philosophy-section" id="philosophy">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">The Sculpted Soul</h2>
+          <p class="section-subtitle">A terracotta tribute to density and design.</p>
+        </div>
+        <div class="philosophy-content">
+          <blockquote class="luxury-quote bangla-quote">
+            "প্রতিটি ইটের ভেতরে একটি আত্মা লুকিয়ে থাকে, যা কেবল হাতুড়ি আর বাটালের সঠিক ছোঁয়া পেলেই জেগে ওঠে। আমরা সাধারণ মাটির তৈরি ইটকে শুধু পুড়িয়েই ক্ষান্ত হইনি; আমরা প্রতিটি ইটের টুকরোকে রূপ দিয়েছি এক একটি অমর গল্পে। এটি আপনার দেয়াল তৈরি করবে না, এটি আপনার ড্রয়িংরুমকে একটি লিভিং মিউজিয়ামে রূপান্তর করবে।"
+          </blockquote>
+          <div class="quote-author">— The Terracotta Renaissance Manifesto</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog Section (The Collection) -->
+    <section class="collection-section" id="collection">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">The Collection</h2>
+          <p class="section-subtitle">Three curated sculptures. Selected clay, timeless durability.</p>
+        </div>
+        
+        <div class="collection-grid">
+          <!-- Card 1: The Heritage Relic -->
+          <div class="collection-card" id="card-heritage">
+            <div class="card-image-box">
+              <div class="card-pattern heritage-pattern"></div>
+              <div class="card-badge">Limited</div>
+            </div>
+            <div class="card-info">
+              <h3 class="card-title">The Heritage Relic</h3>
+              <p class="card-desc">Featuring traditional hand-carved relief textures depicting ancient geological ripples. Fired at maximum vitrification.</p>
+              <div class="card-footer">
+                <span class="card-price">$12,000 USD</span>
+                <button class="btn btn-nav btn-select-model" data-model="Heritage" data-price="12000">Select Variant</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: The Modernist Cube -->
+          <div class="collection-card" id="card-modernist">
+            <div class="card-image-box">
+              <div class="card-pattern modernist-pattern"></div>
+              <div class="card-badge">Minimalist</div>
+            </div>
+            <div class="card-info">
+              <h3 class="card-title">The Modernist Cube</h3>
+              <p class="card-desc">Sleek, geometric contours carved with razor precision. A play of deep shadows and sharp minimal lines for modern spaces.</p>
+              <div class="card-footer">
+                <span class="card-price">$8,500 USD</span>
+                <button class="btn btn-nav btn-select-model" data-model="Modernist" data-price="8500">Select Variant</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: The Custom Relic -->
+          <div class="collection-card" id="card-custom">
+            <div class="card-image-box">
+              <div class="card-pattern custom-pattern"></div>
+              <div class="card-badge">Commission</div>
+            </div>
+            <div class="card-info">
+              <h3 class="card-title">The Custom Relic</h3>
+              <p class="card-desc">Collaborate with our master sculptors. Features custom bespoke reliefs and personal engravings tailored to your legacy.</p>
+              <div class="card-footer">
+                <span class="card-price">$15,000 USD</span>
+                <button class="btn btn-nav btn-select-model" data-model="Custom" data-price="15000">Select Variant</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Configurator Section with 3D brick -->
+    <section class="configurator-section" id="configurator">
+      <div class="container config-container">
+        
+        <!-- Left: Interactive 3D Orbit Viewer -->
+        <div class="config-visual">
+          <div class="orbit-instructions">Drag to Rotate. Experience Sculpted Contours.</div>
+          <div class="scene-3d" id="scene-3d">
+            <div class="brick-3d finish-terracotta model-heritage" id="brick-3d">
+              <div class="face face-front" id="brick-face-front">
+                <!-- Sculpted Pattern Overlays -->
+                <div class="sculpture-overlay"></div>
+                <span class="engrave-text" id="engrave-display-front"></span>
+              </div>
+              <div class="face face-back" id="brick-face-back">
+                <div class="sculpture-overlay"></div>
+                <span class="engrave-text" id="engrave-display-back"></span>
+              </div>
+              <div class="face face-right" id="brick-face-right"></div>
+              <div class="face face-left" id="brick-face-left"></div>
+              <div class="face face-top" id="brick-face-top"></div>
+              <div class="face face-bottom" id="brick-face-bottom"></div>
+            </div>
+            <div class="brick-shadow" id="brick-shadow"></div>
+          </div>
+        </div>
+        
+        <!-- Right: Configurator Form -->
+        <div class="config-options">
+          <h2 class="config-title">Configure Your Relic</h2>
+          <p class="config-desc">Tailor the base model, finish, and engravings. Watch the visualizer adapt instantly.</p>
+          
+          <!-- Base Model Selection -->
+          <div class="option-group">
+            <label class="option-label">Base Model Variant</label>
+            <div class="model-selector">
+              <button class="model-btn active" id="model-heritage-btn" data-model="Heritage" data-price="12000">
+                Heritage Relic
+              </button>
+              <button class="model-btn" id="model-modernist-btn" data-model="Modernist" data-price="8500">
+                Modernist Cube
+              </button>
+              <button class="model-btn" id="model-custom-btn" data-model="Custom" data-price="15000">
+                Custom Commission
+              </button>
+            </div>
+          </div>
+
+          <!-- Finish Selection -->
+          <div class="option-group">
+            <label class="option-label">Select Finish</label>
+            <div class="finish-selector">
+              <button class="finish-btn active" id="finish-terracotta" data-finish="terracotta" data-price-offset="0">
+                <span class="finish-preview terracotta"></span>
+                <span class="finish-name">Classic Ochre</span>
+                <span class="finish-price">Included</span>
+              </button>
+              <button class="finish-btn" id="finish-gold" data-finish="gold" data-price-offset="4000">
+                <span class="finish-preview gold"></span>
+                <span class="finish-name">24K Gild Dust</span>
+                <span class="finish-price">+$4,000</span>
+              </button>
+              <button class="finish-btn" id="finish-obsidian" data-finish="obsidian" data-price-offset="2000">
+                <span class="finish-preview obsidian"></span>
+                <span class="finish-name">Obsidian Glaze</span>
+                <span class="finish-price">+$2,000</span>
+              </button>
+              <button class="finish-btn" id="finish-carrara" data-finish="carrara" data-price-offset="3000">
+                <span class="finish-preview carrara"></span>
+                <span class="finish-name">Carrara Vein</span>
+                <span class="finish-price">+$3,000</span>
+              </button>
+            </div>
+          </div>
+          
+          <!-- Custom Engraving -->
+          <div class="option-group">
+            <label class="option-label" for="engraving-input">Bespoke Engraving <span class="label-hint">(Max 8 characters)</span></label>
+            <input type="text" id="engraving-input" class="engraving-input" placeholder="BRQX 2026" maxlength="8">
+          </div>
+
+          <!-- Display Case selection -->
+          <div class="option-group">
+            <label class="option-label">Velvet Display Case</label>
+            <div class="case-selector">
+              <button class="case-btn active" id="case-obsidian" data-case="Obsidian Black">
+                <span class="case-dot obsidian-black"></span>
+                Obsidian
+              </button>
+              <button class="case-btn" id="case-emerald" data-case="Emerald Green">
+                <span class="case-dot emerald-green"></span>
+                Emerald
+              </button>
+              <button class="case-btn" id="case-crimson" data-case="Royal Crimson">
+                <span class="case-dot royal-crimson"></span>
+                Crimson
+              </button>
+            </div>
+          </div>
+
+          <div class="config-price-summary">
+            <div class="price-row">
+              <span>Selected Sculpture Model</span>
+              <span id="summary-model-price">$12,000</span>
+            </div>
+            <div class="price-row">
+              <span>Finish Treatment Upgrade</span>
+              <span id="summary-finish-price">+$0</span>
+            </div>
+            <div class="price-row highlight">
+              <span>Total Price</span>
+              <span id="summary-total-price">$12,000 USD</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block" id="btn-config-acquire">Buy Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Mini-Game Section (Memory Challenge) -->
+    <section class="game-section" id="mini-game">
+      <div class="container game-container-center">
+        
+        <div class="chisel-header text-center">
+          <div class="badge">VIP Access Game</div>
+          <h2 class="chisel-headline">The Luxury Brick Memory Challenge</h2>
+          <p class="chisel-instruction">Test your focus. Match the symbols of true quality.</p>
+        </div>
+
+        <div class="chisel-game-wrapper" id="memory-game-wrapper" style="max-width: 480px; aspect-ratio: auto; padding: 24px;">
+          <!-- Celebration Modal Overlay -->
+          <div class="celebration-overlay hidden" id="celebration-modal">
+            <div class="celebration-box animate-scale-up">
+              <div class="success-icon-badge">✓</div>
+              <h3 class="celebration-heading" style="font-size: 1.6rem; margin-top: 10px;">Congratulations!</h3>
+              <p class="celebration-desc" style="margin-bottom: 12px; font-weight: 600; color: #fff;">You remembered true quality.</p>
+              <p class="celebration-desc" style="margin-bottom: 20px;">You have unlocked THE LUXURY RED BRICK™</p>
+              <button class="btn btn-primary" id="btn-acquire-piece-cta" style="width: 100%;">Claim Your Brick</button>
+              <button class="btn btn-secondary" id="btn-restart-memory" style="margin-top: 10px; width: 100%;">Play Again</button>
+            </div>
+          </div>
+
+          <div class="memory-hud">
+            <div class="hud-stat">Moves: <span id="moves-count">0</span></div>
+            <div class="hud-stat">Time: <span id="timer-val">00:00</span></div>
+            <div class="hud-stat">Progress: <span id="match-percent">0%</span></div>
+          </div>
+
+          <div class="memory-progress-track">
+            <div class="memory-progress-fill" id="memory-progress-fill"></div>
+          </div>
+          
+          <div class="memory-grid" id="memory-grid">
+            <!-- 8 Cards will be dynamically injected here by JS -->
+          </div>
+
+          <canvas id="confetti-canvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5;"></canvas>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Social Proof Reviews -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Endorsements</h2>
+          <p class="section-subtitle">What the arbiters of taste are saying about the Legendary Brick.</p>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"It's no longer simple masonry. The Heritage Relic sits in my entry gallery. The shadows cast by the terracotta relief are absolutely stunning under low spotlight."</p>
+            <div class="review-user">— Beatrice H., Art Curator</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"I ordered the Modernist Cube in the Obsidian finish. It has this incredible tactile density. It's the center of conversation at all my director dinners."</p>
+            <div class="review-user">— Sir Marcus D., Partner at Apex Capital</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Carving the block in the online simulator was deeply satisfying, but the physical element in its velvet case is a true marvel of fine art."</p>
+            <div class="review-user">— Kenneth R., Collector</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="reviews-section" style="background: linear-gradient(180deg, #060606 0%, #0d0d0d 100%); border-top: 1px solid rgba(255,255,255,0.01); padding: 100px 0;">
+      <div class="container text-center" style="max-width: 600px;">
+        <div class="badge" style="margin-bottom: 20px;">Limited Reserve</div>
+        <h2 class="section-title" style="font-size: 2.8rem; line-height: 1.2; margin-bottom: 24px;">Own the Legendary Brick</h2>
+        <p class="section-subtitle" style="margin-bottom: 40px; line-height: 1.8;">
+          Join the elite circle of art collectors who appreciate the flawless, architectural lines of the world's most luxurious clay block. Every sculpture is hand-registered in our central central Swiss Central vault.
+        </p>
+        <a href="#configurator" class="btn btn-primary" style="padding: 18px 45px; font-size: 1.1rem; letter-spacing: 0.15em;">Acquire Now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay hidden" id="checkout-modal">
+    <div class="checkout-card" id="checkout-card-content">
+      <button class="modal-close" id="btn-close-checkout" aria-label="Close Checkout">&times;</button>
+      
+      <!-- Checkout Step 1: Form -->
+      <div class="checkout-step" id="checkout-step-details">
+        <h3 class="checkout-heading">Acquire Sculptured Relic</h3>
+        <div class="checkout-product-summary">
+          <div class="summary-line"><strong>Selected Model:</strong> <span id="checkout-sum-model">Heritage Relic</span></div>
+          <div class="summary-line"><strong>Selected Finish:</strong> <span id="checkout-sum-finish">Raw Terracotta</span></div>
+          <div class="summary-line"><strong>Custom Engraving:</strong> <span id="checkout-sum-engrave">BRQX 2026</span></div>
+          <div class="summary-line"><strong>Display Case:</strong> <span id="checkout-sum-case">Obsidian Black Velvet</span></div>
+          <div class="summary-line highlight"><strong>Total Amount:</strong> <span id="checkout-sum-total">$12,000 USD</span></div>
+        </div>
+        
+        <form class="checkout-form" id="checkout-form" onsubmit="event.preventDefault();">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="shipping-name">Full Name</label>
+              <input type="text" id="shipping-name" required placeholder="Alexander Mercer">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="shipping-email">Email Address</label>
+              <input type="email" id="shipping-email" required placeholder="alexander@mercer.holdings">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="shipping-address">Delivery Address</label>
+              <input type="text" id="shipping-address" required placeholder="742 Evergreen Terrace">
+            </div>
+          </div>
+          
+          <!-- Promo Code Input -->
+          <div class="form-row">
+            <div class="form-group promo-group">
+              <label for="promo-input">Promo/VIP Code</label>
+              <div class="promo-input-wrapper">
+                <input type="text" id="promo-input" placeholder="Enter code">
+                <button type="button" class="btn btn-secondary btn-apply-promo" id="btn-apply-promo">Apply</button>
+              </div>
+              <span class="promo-feedback" id="promo-feedback"></span>
+            </div>
+          </div>
+
+          <div class="payment-card-visual">
+            <div class="card-chip"></div>
+            <div class="card-number" id="card-number-display">•••• •••• •••• ••••</div>
+            <div class="card-holder" id="card-holder-display">CARDHOLDER NAME</div>
+            <div class="card-expiry" id="card-expiry-display">12/29</div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="card-num">Card Number</label>
+              <input type="text" id="card-num" required placeholder="4111 2222 3333 4444" maxlength="19">
+            </div>
+          </div>
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label for="card-exp">Expiry</label>
+              <input type="text" id="card-exp" required placeholder="MM/YY" maxlength="5">
+            </div>
+            <div class="form-group">
+              <label for="card-cvv">CVV</label>
+              <input type="password" id="card-cvv" required placeholder="•••" maxlength="4">
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-block" id="btn-submit-payment">Verify & Transfer Funds</button>
+        </form>
+      </div>
+
+      <!-- Checkout Step 2: Processing Animation -->
+      <div class="checkout-step hidden" id="checkout-step-processing">
+        <div class="processing-wrapper">
+          <div class="loading-ring">
+            <div></div><div></div><div></div><div></div>
+          </div>
+          <h3 class="processing-title">Verifying Vault Ledger</h3>
+          <p class="processing-subtitle" id="processing-status-text">Securing secure connection to Swiss Central Bank...</p>
+        </div>
+      </div>
+
+      <!-- Checkout Step 3: Success Screen -->
+      <div class="checkout-step hidden" id="checkout-step-success">
+        <div class="success-wrapper">
+          <div class="success-icon-badge">✓</div>
+          <h3 class="success-title">Fund Transfer Approved</h3>
+          <p class="success-subtitle">Your fine art relic has been allocated from the reserve gallery vault.</p>
+          <div class="receipt-box">
+            <div class="receipt-row"><span>Transaction ID:</span> <strong id="receipt-tx-id">TX-984029482-BRQX</strong></div>
+            <div class="receipt-row"><span>Serial Assigned:</span> <strong id="receipt-serial">#BRQX-0482/100</strong></div>
+            <div class="receipt-row"><span>ETA Delivery:</span> <strong>3 business days (Armored Courier)</strong></div>
+          </div>
+          <button class="btn btn-primary" id="btn-checkout-done">Return to Gallery</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">BRQX</div>
+      <div class="footer-text">© 2026 BRQX Fine Art Group. All rights preserved. Shaped in clay, destined for eternity.</div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
